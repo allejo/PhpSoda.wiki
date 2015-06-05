@@ -17,3 +17,5 @@
 - [Writing to a Dataset](https://github.com/allejo/PhpSoda/wiki/Writing-to-a-Dataset)
     - [Upsert](https://github.com/allejo/PhpSoda/wiki/Writing-to-a-Dataset#upsert)
     - [Replace](https://github.com/allejo/PhpSoda/wiki/Writing-to-a-Dataset#replace)
+    - [Using JSON](https://github.com/allejo/PhpSoda/wiki/Reading-from-a-File#handling-json)
+    - [Using CSV](https://github.com/allejo/PhpSoda/wiki/Reading-from-a-File#handling-csv)
