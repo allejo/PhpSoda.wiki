@@ -1,0 +1,1 @@
+Found an issue? Something not clear? Submit an [issue](https://github.com/allejo/PhpSoda/issues) to let us know!
