@@ -19,3 +19,4 @@
     - [Replace](https://github.com/allejo/PhpSoda/wiki/Writing-to-a-Dataset#replace)
     - [Using JSON](https://github.com/allejo/PhpSoda/wiki/Reading-from-a-File#handling-json)
     - [Using CSV](https://github.com/allejo/PhpSoda/wiki/Reading-from-a-File#handling-csv)
+    - [Custom Formats](https://github.com/allejo/PhpSoda/wiki/Custom-data-formats)
