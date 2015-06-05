@@ -21,7 +21,6 @@ But if you wanted results specifically from Little Rock, Arkansas, you could use
 ```php
 $simpleFilter = "state=AR";
 
-// Fetch the dataset into an associative array
 $results = $ds->getDataset($simpleFilter);
 ```
 
@@ -45,6 +44,5 @@ $arrayFilter = array(
 ```php
 $arrayFilter = array("state" => "AR");
 
-// Fetch the dataset into an associative array
 $results = $ds->getDataset($arrayFilter);
 ```
