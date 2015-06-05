@@ -33,3 +33,14 @@ A SodaClient object which contains all of the information about the API endpoint
 
 - **$resourceID**  
 The 4x4 unique identifier for your dataset; it's the thing that looks like `pkfj-5jsd`
+
+### Example Usage
+
+Here's an example of how to retrieve a dataset.
+
+```php
+$sc = new SodaClient("opendata.socrata.com");
+$ds = new SodaDataset($sc, "pkfj-5jsd");
+
+$results = $ds->getDataset();
+```
