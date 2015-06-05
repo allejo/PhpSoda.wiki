@@ -14,7 +14,7 @@ If you would like to build the simple filter as a string, you must format it as 
 
 But if you wanted results specifically from Little Rock, Arkansas, you could use `state=AR&city=Little Rock`.
 
-**Warning**: Creating a simple filter using a string requires that you `[urlencode()](http://php.net/manual/en/function.urlencode.php)` your filter as PhpSoda does not do this for string simple filters. It is recommended you use an associative array instead.
+**Warning**: Creating a simple filter using a string requires that you [`urlencode()`](http://php.net/manual/en/function.urlencode.php) your filter as PhpSoda does not do this for string simple filters. It is recommended you use an associative array instead.
 
 ##### Example
 
