@@ -2,7 +2,7 @@
 
 - [Installation](https://github.com/allejo/PhpSoda/wiki/Installation)
     - [Composer](https://github.com/allejo/PhpSoda/wiki/Installation#using-composer)
-    - [Phar](https://github.com/allejo/PhpSoda/wiki/Installation#using-a-phar)
+    - [Using a Phar](https://github.com/allejo/PhpSoda/wiki/Installation#using-a-phar)
 - [Fetching a Dataset](https://github.com/allejo/PhpSoda/wiki/Fetching-a-Dataset)
     - [Basic Usage](https://github.com/allejo/PhpSoda/wiki/Fetching-a-Dataset#example-usage)
     - [Simple Filters](https://github.com/allejo/PhpSoda/wiki/Simple-Filters)
