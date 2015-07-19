@@ -1,6 +1,6 @@
 Using PhpSoda in your project couldn't get easier.
 
-### Recommended Installation Method
+### Using Composer
 
 The recommended and easiest way to start using PhpSoda in your project is by using [Composer](https://getcomposer.org/) and requiring the `php-soda` [package](https://packagist.org/packages/allejo/php-soda) in your `composer.json` file.
 
@@ -18,30 +18,16 @@ Now, tell Composer to download and setup PhpSoda to be used in your code:
 php composer.phar update allejo/php-soda
 ```
 
-### Other Installation Methods
+### Using a Phar
 
-While other installation methods aren't officially supported, you may include PhpSoda in your project using other methods.
+Using an autoloader isn't always the simplest solution when Composer isn't being used. The second official method of using PhpSoda is using the Phar file provided on the [Releases](https://github.com/allejo/PhpSoda/releases) page. Simply download the Phar file and include or require it in your PHP script and it can be used as easily as [soda-php](https://github.com/socrata/soda-php).
 
-#### Getting the library
+```php
+<?php
 
-##### As Submodule
+include "phpsoda.phar";
 
-You may include PhpSoda as a submodule
+use allejo\Socrata\SodaClient;
 
-```
-git submodule add https://github.com/allejo/PhpSoda php-soda
-```
-
-##### Manually
-
-Visit the [PhpSoda releases](https://github.com/allejo/PhpSoda/releases) and download the tar.gz of the version you would like to use and extract it in your project.
-
-#### Generating an autoloader
-
-If you are not using Composer in your project and you have selected to use PhpSoda as a submodule or manually, you will have to include all of the PhpSoda files manually or generate an autoload file that can be included.
-
-Take a look at the [Autoload](https://github.com/theseer/Autoload) project to generate an autoload file with a command as such:
-
-```
-phpab -o phpsoda-autoload.php -b /path/to/PhpSoda/src composer.json
+$sc = new SodaClient("opendata.socrata.com");
 ```
