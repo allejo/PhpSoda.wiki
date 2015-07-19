@@ -1,8 +1,8 @@
 ## General
 
 - [Installation](https://github.com/allejo/PhpSoda/wiki/Installation)
-    - [Composer](https://github.com/allejo/PhpSoda/wiki/Installation#recommended-installation-method)
-    - [Manually](https://github.com/allejo/PhpSoda/wiki/Installation#other-installation-methods)
+    - [Composer](https://github.com/allejo/PhpSoda/wiki/Installation#using-composer)
+    - [Manually](https://github.com/allejo/PhpSoda/wiki/Installation#using-a-phar)
 - [Fetching a Dataset](https://github.com/allejo/PhpSoda/wiki/Fetching-a-Dataset)
     - [Basic Usage](https://github.com/allejo/PhpSoda/wiki/Fetching-a-Dataset#example-usage)
     - [Simple Filters](https://github.com/allejo/PhpSoda/wiki/Simple-Filters)
