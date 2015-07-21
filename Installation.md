@@ -2,7 +2,7 @@ Using PhpSoda in your project couldn't get easier.
 
 ### Using Composer
 
-The recommended and easiest way to start using PhpSoda in your project is by using [Composer](https://getcomposer.org/) and requiring the `php-soda` [package](https://packagist.org/packages/allejo/php-soda) in your `composer.json` file.
+One way to start using PhpSoda in your project is by using [Composer](https://getcomposer.org/) and requiring the `php-soda` [package](https://packagist.org/packages/allejo/php-soda) in your `composer.json` file.
 
 ```json
 {
