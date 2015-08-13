@@ -20,3 +20,4 @@
     - [Using JSON](https://github.com/allejo/PhpSoda/wiki/Reading-from-a-File#handling-json)
     - [Using CSV](https://github.com/allejo/PhpSoda/wiki/Reading-from-a-File#handling-csv)
     - [Custom Formats](https://github.com/allejo/PhpSoda/wiki/Custom-data-formats)
+- [Troubleshooting](https://github.com/allejo/PhpSoda/wiki/Troubleshooting)
