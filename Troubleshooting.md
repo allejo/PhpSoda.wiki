@@ -1,7 +1,5 @@
 Here are some common errors (and solutions) that users may face.
 
-## Common Errors
-
 ### Class not found
 
 ```
