@@ -20,6 +20,13 @@ Some actions, such as writing datasets or accessing private datasets, require [a
 - **$password**  
 ...and the password for the authentication
 
+#### OAuth2.0
+
+Fetching the OAuth2.0 token is **not** handled by the PhpSoda library but passing the token to Socrata in API calls is supported with `SodaClient::setOAuth2Token()`.
+
+```php
+$sc->setOAuth2Token("<token>");
+```
 ### SodaDataset
 
 The **SodaData** is used to interact with a dataset and it requires a SodaClient instance in order to make the API calls.
