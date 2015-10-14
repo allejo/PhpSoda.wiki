@@ -2,20 +2,10 @@ Using PhpSoda in your project couldn't get easier.
 
 ### Using Composer
 
-One way to start using PhpSoda in your project is by using [Composer](https://getcomposer.org/) and requiring the `php-soda` [package](https://packagist.org/packages/allejo/php-soda) in your `composer.json` file.
-
-```json
-{
-    "require": {
-        "allejo/php-soda": "*"
-    }
-}
-```
-
-Now, tell Composer to download and setup PhpSoda to be used in your code:
+One way to start using PhpSoda in your project is by using [Composer](https://getcomposer.org/) and requiring the `php-soda` [package](https://packagist.org/packages/allejo/php-soda).
 
 ```
-php composer.phar update allejo/php-soda
+php composer.phar require allejo/php-soda
 ```
 
 ### Using a Phar
