@@ -112,7 +112,7 @@ $soql->select("region", "MAX(magnitude)")->group("region");
 
 ### LIMIT
 
-Limit the number of results returned in a dataset. The maximum number that can be used as a [limit is 50000](http://dev.socrata.com/docs/paging.html) (this is a restriction by the Socrata API itself); any number greater than 50000 will ignored and 50000 will be used as the default.
+Limit the number of results returned in a dataset.
 
 **Tip**: Any number less than 0 or non-number will throw a `OutOfBoundsException` or `InvalidArgumentException`, respectively.
 
